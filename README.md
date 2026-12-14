@@ -22,6 +22,11 @@ A Flutter-based country guide application featuring **195 countries**, their fla
 - Navigate between the home screen and country detail pages.
 - Alphabetically sorted country list.
 
+## 🌐 Language
+
+- The application interface is currently available in **Turkish** only.
+- Country information and navigation labels are displayed in Turkish.
+
 ## 🛠️ Built With
 
 - [Flutter](https://flutter.dev/)

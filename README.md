@@ -1,17 +1,72 @@
-# world_explorer
+# 🌍 World Explorer
 
-World Explorer - Country Guide App
+A Flutter-based country guide application featuring **195 countries**, their flags, capitals, populations, currencies, official languages, and continents.
 
-## Getting Started
+## 📱 Screenshots
 
-This project is a starting point for a Flutter application.
+| Home Screen | Country Details |
+|:---:|:---:|
+| ![Home Screen](screenshots/home.png) | ![Country Details](screenshots/details.png) |
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Explore information about 195 countries.
+- View country flags.
+- Browse country names and capitals.
+- View detailed country information:
+    - Population
+    - Capital city
+    - Currency
+    - Official language
+    - Continent
+- Navigate between the home screen and country detail pages.
+- Alphabetically sorted country list.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Built With
+
+- [Flutter](https://flutter.dev/)
+- [Dart](https://dart.dev/)
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/rhaiowo/world-explorer.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd world-explorer
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 👨‍💻 Developer
+
+**Aybek**
+
+GitHub: [@rhaiowo](https://github.com/rhaiowo)
+
+---
+
+*World Explorer – My first Flutter portfolio project.*

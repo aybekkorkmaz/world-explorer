@@ -1,3 +1,5 @@
+![World Explorer Showcase](assets/world_explorer_showcase.png)
+
 # World Explorer
 
 A Flutter country guide for exploring 195 countries. Browse an alphabetical list and open a country to view its flag, capital, population, currency, official language and continent.

@@ -1,77 +1,36 @@
-# 🌍 World Explorer
+# World Explorer
 
-A Flutter-based country guide application featuring **195 countries**, their flags, capitals, populations, currencies, official languages, and continents.
+A Flutter country guide for exploring 195 countries. Browse an alphabetical list and open a country to view its flag, capital, population, currency, official language and continent.
 
-## 📱 Screenshots
+The interface, country information and navigation labels are currently in Turkish.
 
-| Home Screen | Country Details |
-|:---:|:---:|
-| ![Home Screen](screenshots/home.png) | ![Country Details](screenshots/details.png) |
+## Features
 
-## ✨ Features
+- Browse countries and capitals in alphabetical order.
+- View flags and detailed information on a dedicated screen.
+- Navigate between the home screen and country details.
 
-- Explore information about 195 countries.
-- View country flags.
-- Browse country names and capitals.
-- View detailed country information:
-    - Population
-    - Capital city
-    - Currency
-    - Official language
-    - Continent
-- Navigate between the home screen and country detail pages.
-- Alphabetically sorted country list.
+## Screenshots
 
-## 🌐 Language
+| Home screen | Country details |
+| --- | --- |
+| ![Home screen](screenshots/home.png) | ![Country details](screenshots/details.png) |
 
-- The application interface is currently available in **Turkish** only.
-- Country information and navigation labels are displayed in Turkish.
+## Built with
 
-## 🛠️ Built With
+Flutter and Dart.
 
-- [Flutter](https://flutter.dev/)
-- [Dart](https://dart.dev/)
+## Getting started
 
-## 🚀 Getting Started
+Install the Flutter SDK and set up a device or emulator. The Dart SDK is included with Flutter. From a terminal:
 
-### Prerequisites
+```sh
+git clone https://github.com/aybekkorkmaz/world-explorer.git
+cd world-explorer
+flutter pub get
+flutter run
+```
 
-- Flutter SDK
-- Dart SDK
-- Android Studio or Visual Studio Code
+## Developer
 
-### Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/rhaiowo/world-explorer.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd world-explorer
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   flutter pub get
-   ```
-
-4. Run the application:
-
-   ```bash
-   flutter run
-   ```
-
-## 👨‍💻 Developer
-
-**Aybek**
-
-GitHub: [@rhaiowo](https://github.com/rhaiowo)
-
----
-
-*World Explorer – My first Flutter portfolio project.*
+Built by [Aybek](https://github.com/aybekkorkmaz) as a first Flutter portfolio project.

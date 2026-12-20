@@ -1,4 +1,4 @@
-![World Explorer Showcase](assets/world_explorer_showcase.png)
+![World Explorer Showcase](assets/world_explorer_showcase_v2.png)
 
 # World Explorer
 
